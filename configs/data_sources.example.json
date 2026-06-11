@@ -1,0 +1,93 @@
+{
+  "database_path": "data/ph_collection.sqlite3",
+  "raw_dir": "data/raw",
+  "user_agent": "PHDataCollector/0.1 (+https://example.local/contact)",
+  "sources": [
+    {
+      "id": "sample_csv",
+      "type": "csv_file",
+      "enabled": true,
+      "path": "data/sample_sources.csv",
+      "field_map": {
+        "external_id": "id",
+        "title": "title",
+        "url": "url",
+        "published_at": "published_at",
+        "payload": "."
+      }
+    },
+    {
+      "id": "example_public_json",
+      "type": "http_json",
+      "enabled": false,
+      "url": "https://example.com/data.json",
+      "record_selector": "items",
+      "rate_limit_seconds": 2,
+      "retries": 2,
+      "field_map": {
+        "external_id": "id",
+        "title": "name",
+        "url": "url",
+        "published_at": "date",
+        "payload": "."
+      }
+    },
+    {
+      "id": "example_html_links",
+      "type": "http_html_links",
+      "enabled": false,
+      "url": "https://example.com/",
+      "rate_limit_seconds": 2,
+      "retries": 2
+    },
+    {
+      "id": "example_html_css",
+      "type": "http_html_css",
+      "enabled": false,
+      "url": "https://example.com/",
+      "record_selector": "a",
+      "field_map": {
+        "external_id": {
+          "selector": ".",
+          "attribute": "href"
+        },
+        "title": ".",
+        "url": {
+          "selector": ".",
+          "attribute": "href"
+        }
+      },
+      "rate_limit_seconds": 2,
+      "retries": 2
+    },
+    {
+      "id": "ph_profile_example",
+      "type": "ph_profile",
+      "enabled": false,
+      "profile_urls": [
+        "https://www.pornhub.com/model/example"
+      ],
+      "max_pages": 3,
+      "max_videos": 100,
+      "include_video_details": true,
+      "include_related": true,
+      "include_media_definitions": true,
+      "download_enabled": true,
+      "download_dir": "data/downloads",
+      "download_quality": "best[height<=720]/best",
+      "cookies_path": "data/private/cookies.txt",
+      "headless": true,
+      "browser_channel": "chrome",
+      "rate_limit_seconds": 2,
+      "concurrency": 1
+    },
+    {
+      "id": "example_sitemap",
+      "type": "http_sitemap",
+      "enabled": false,
+      "url": "https://example.com/sitemap.xml",
+      "rate_limit_seconds": 2,
+      "retries": 2
+    }
+  ]
+}

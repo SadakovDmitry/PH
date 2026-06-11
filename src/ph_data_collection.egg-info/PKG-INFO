@@ -1,0 +1,33 @@
+Metadata-Version: 2.4
+Name: ph-data-collection
+Version: 0.1.0
+Summary: Research-grade data collection block for the PH project.
+Requires-Python: >=3.9
+Requires-Dist: beautifulsoup4>=4.14
+Requires-Dist: httpx[http2]>=0.28
+Requires-Dist: playwright>=1.56
+Requires-Dist: pydantic>=2.13
+Requires-Dist: yt-dlp<2025.11.12,>=2025.10.14; python_version < "3.10"
+Requires-Dist: yt-dlp>=2025.11.12; python_version >= "3.10"
+Provides-Extra: browser
+Requires-Dist: playwright>=1.56; extra == "browser"
+Requires-Dist: pytest-playwright>=0.7; extra == "browser"
+Provides-Extra: crawler
+Requires-Dist: scrapy>=2.16; extra == "crawler"
+Provides-Extra: fast-html
+Requires-Dist: selectolax>=0.4; extra == "fast-html"
+Provides-Extra: analytics
+Requires-Dist: duckdb>=1.4; extra == "analytics"
+Requires-Dist: pandas>=2.3; extra == "analytics"
+Provides-Extra: dev
+Requires-Dist: pytest>=9; extra == "dev"
+Requires-Dist: ruff>=0.14; extra == "dev"
+Provides-Extra: all
+Requires-Dist: playwright>=1.56; extra == "all"
+Requires-Dist: pytest-playwright>=0.7; extra == "all"
+Requires-Dist: scrapy>=2.16; extra == "all"
+Requires-Dist: selectolax>=0.4; extra == "all"
+Requires-Dist: duckdb>=1.4; extra == "all"
+Requires-Dist: pandas>=2.3; extra == "all"
+Requires-Dist: pytest>=9; extra == "all"
+Requires-Dist: ruff>=0.14; extra == "all"

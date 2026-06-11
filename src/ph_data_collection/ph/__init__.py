@@ -1,0 +1,2 @@
+"""Pornhub-specific collection tools."""
+

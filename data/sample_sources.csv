@@ -1,0 +1,3 @@
+id,title,url,published_at,category
+sample-001,Example source item,https://example.com/items/1,2026-06-10,seed
+sample-002,Second source item,https://example.com/items/2,2026-06-10,seed

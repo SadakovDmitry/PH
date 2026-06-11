@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+
+data/*.sqlite3
+data/*.sqlite3-shm
+data/*.sqlite3-wal
+data/raw/
+data/exports/
+data/research/
+
+полезные репозитории/
+
+!.gitkeep
+!data/sample_sources.csv

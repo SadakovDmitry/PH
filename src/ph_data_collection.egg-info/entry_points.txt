@@ -1,0 +1,2 @@
+[console_scripts]
+ph-data-collection = ph_data_collection.cli:main
